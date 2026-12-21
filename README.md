@@ -9,6 +9,17 @@ This is **not a UI mockup** — the backend is a real FastAPI server, the AI
 brain is a real provider (Groq), the speech is real (ElevenLabs / browser
 Web Speech), and the face is real 3D geometry (Three.js / React Three Fiber).
 
+## 🎥 Demo Video
+
+Watch a short demo of AETHER AI in action — the 3D particle robotic face,
+the HUD command centre, real voice conversation, and the Bhagavad Gita
+Wisdom Core — recorded from the running application:
+
+<video controls src="demo_aether_ai.mp4" width="100%"></video>
+
+<p><em>demo_aether_ai.mp4 (5.3 MB MP4, committed to this repo) — plays
+directly on GitHub.</em></p>
+
 ---
 
 ## Screenshots
