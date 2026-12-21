@@ -1,0 +1,30 @@
+# Secrets — provided via Vercel environment variables
+.env
+backend/.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+backend/venv/
+.venv/
+.pytest_cache/
+
+# Node / build tooling (frontend/dist IS deployed)
+node_modules/
+.vite/
+
+# Repo tooling / docs not needed at runtime
+.git/
+.gitignore
+README.md
+.env.example
+frontend/.env.example
+tests/
+scripts/
+assets/screenshots/
+logs/
+*.log
+*.pid
+start.sh
+stop.sh
